@@ -1,0 +1,16 @@
+services:
+  backend:
+    build: ./fullstack
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./fullstack:/app
+
+  frontend:
+    build: ./frontend
+    ports:
+      - "3000:3000"
+    volumes:
+      - ./frontend:/app
+    depends_on:
+      - backend
