@@ -1,0 +1,27 @@
+/* TEXTAREA STYLE */
+textarea {
+  width: 100%;
+  min-height: 90px;
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 12px;
+  color: var(--text-primary);
+  font-family: 'DM Sans', sans-serif;
+  font-size: 0.85rem;
+  resize: none;
+  margin-bottom: 12px;
+}
+
+textarea:focus {
+  border-color: var(--border-focus);
+  box-shadow: 0 0 0 3px rgba(196, 164, 106, 0.08);
+}
+
+/* PROJECT DESCRIPTION */
+.project-desc {
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+  margin: 8px 0 12px;
+  line-height: 1.5;
+}
