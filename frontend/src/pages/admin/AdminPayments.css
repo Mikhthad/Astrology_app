@@ -1,0 +1,71 @@
+.admin-pay-container {
+  min-height: 100vh;
+  background: radial-gradient(circle at top, #1e1b4b, #020617);
+  color: #ffffff;
+  padding: 40px;
+  font-family: "Segoe UI", sans-serif;
+}
+
+.admin-pay-title {
+  font-size: 28px;
+  margin-bottom: 20px;
+  color: #c084fc;
+}
+
+.admin-pay-error {
+  color: #ef4444;
+  margin-bottom: 10px;
+}
+
+.admin-pay-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: rgba(49, 46, 129, 0.4);
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 0 20px rgba(168, 85, 247, 0.3);
+}
+
+.admin-pay-table thead {
+  background: #312e81;
+}
+
+.admin-pay-table th {
+  padding: 12px;
+  text-align: left;
+  color: #c084fc;
+}
+
+.admin-pay-table td {
+  padding: 10px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.admin-pay-table tr:hover {
+  background: rgba(168, 85, 247, 0.1);
+}
+
+.admin-pay-table select {
+  padding: 6px;
+  border-radius: 6px;
+  border: none;
+  background: #1e1b4b;
+  color: #fff;
+  cursor: pointer;
+}
+
+.status {
+  font-weight: bold;
+}
+
+.status-PENDING {
+  color: #facc15;
+}
+
+.status-SUCCESS {
+  color: #22c55e;
+}
+
+.status-FAILED {
+  color: #ef4444;
+}

@@ -1,0 +1,95 @@
+.payment-container {
+  min-height: 100vh;
+  background: radial-gradient(circle at top, #1e1b4b, #020617);
+  color: #ffffff;
+  padding: 40px;
+  font-family: "Segoe UI", sans-serif;
+}
+
+.payment-title {
+  font-size: 28px;
+  margin-bottom: 20px;
+  color: #c084fc;
+}
+
+.payment-message {
+  margin-bottom: 15px;
+  color: #22c55e;
+}
+
+.payment-form {
+  background: rgba(49, 46, 129, 0.4);
+  padding: 20px;
+  border-radius: 15px;
+  width: 300px;
+  margin-bottom: 30px;
+  backdrop-filter: blur(10px);
+  box-shadow: 0 0 20px rgba(168, 85, 247, 0.3);
+}
+
+.payment-form input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 15px;
+  border-radius: 10px;
+  border: none;
+  outline: none;
+  background: #1e1b4b;
+  color: #fff;
+}
+
+.payment-btn {
+  width: 100%;
+  padding: 12px;
+  background: linear-gradient(145deg, #7c3aed, #4c1d95);
+  border: none;
+  border-radius: 10px;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.payment-btn:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 20px rgba(168, 85, 247, 0.6);
+}
+
+.payment-list {
+  margin-top: 20px;
+}
+
+.payment-card {
+  background: rgba(49, 46, 129, 0.4);
+  padding: 20px;
+  border-radius: 15px;
+  margin-bottom: 15px;
+  backdrop-filter: blur(10px);
+  box-shadow: 0 0 15px rgba(168, 85, 247, 0.3);
+  transition: 0.3s;
+}
+
+.payment-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 0 25px rgba(168, 85, 247, 0.6);
+}
+
+.status {
+  font-weight: bold;
+}
+
+.status.PENDING {
+  color: #facc15;
+}
+
+.status.SUCCESS {
+  color: #22c55e;
+}
+
+.status.FAILED {
+  color: #ef4444;
+}
+
+.payment-date {
+  font-size: 12px;
+  color: #aaa;
+}

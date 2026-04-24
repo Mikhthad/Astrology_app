@@ -1,19 +1,16 @@
-# Python
 venv/
 __pycache__/
 *.pyc
-
-# Django
 db.sqlite3
 
-# Node
-node_modules/
+*.log
 
-# Env
+node_modules/
+build/
+
 .env
 
-# VS Code
 .vscode/
 
-# Docker
-*.log
+.DS_Store
+Thumbs.db

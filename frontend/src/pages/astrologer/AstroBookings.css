@@ -1,0 +1,73 @@
+.astro-book-container {
+  min-height: 100vh;
+  background: radial-gradient(circle at top, #1e1b4b, #020617);
+  color: #ffffff;
+  padding: 40px;
+  font-family: "Segoe UI", sans-serif;
+}
+
+.astro-book-title {
+  font-size: 28px;
+  margin-bottom: 20px;
+  color: #a78bfa;
+}
+
+/* Message */
+.astro-book-message {
+  margin-bottom: 15px;
+  color: #22c55e;
+}
+
+.astro-book-list {
+  margin-top: 20px;
+}
+
+.astro-book-card {
+  background: rgba(49, 46, 129, 0.4);
+  padding: 20px;
+  border-radius: 15px;
+  margin-bottom: 15px;
+  backdrop-filter: blur(10px);
+  box-shadow: 0 0 15px rgba(168, 85, 247, 0.3);
+  transition: 0.3s;
+}
+
+.astro-book-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 0 25px rgba(168, 85, 247, 0.6);
+}
+
+.astro-user {
+  font-weight: bold;
+  color: #c084fc;
+  margin-bottom: 5px;
+}
+
+.astro-status {
+  margin-top: 10px;
+}
+
+.astro-status select {
+  padding: 8px;
+  border-radius: 8px;
+  border: none;
+  background: #1e1b4b;
+  color: #fff;
+  cursor: pointer;
+}
+
+.status-PENDING {
+  color: #facc15;
+}
+
+.status-CONFIRMED {
+  color: #22c55e;
+}
+
+.status-COMPLETED {
+  color: #38bdf8;
+}
+
+.status-CANCELLED {
+  color: #ef4444;
+}

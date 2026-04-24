@@ -1,16 +1,21 @@
 services:
+
   backend:
-    build: ./fullstack
+    build:
+      context: ./backend
+    container_name: django_backend
     ports:
       - "8000:8000"
     volumes:
-      - ./fullstack:/app
+      - ./backend:/app
 
   frontend:
-    build: ./frontend
+    build:
+      context: ./frontend
+    container_name: react_frontend
     ports:
       - "3000:3000"
     volumes:
       - ./frontend:/app
-    depends_on:
-      - backend
+    stdin_open: true
+    tty: true
